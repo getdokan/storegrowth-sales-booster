@@ -1,334 +1,370 @@
-=== StoreGrowth - Upsell, BOGO, Quick View, Direct Checkout & Side Cart for WooCommerce ===
+=== StoreGrowth: BOGO, Direct Checkout, Quick View, Upsell & Advanced Coupons ===
 Contributors: wedevs, tareq1988, nizamuddinbabu
-Tags: BOGO, Upsells, Direct Checkout, Quick View, Order Bumps
-
+Tags: bogo, direct checkout, quick view, upsell, advanced coupons
 Requires at least: 6.2
-Tested up to: 7.0
+Tested up to: 7.1
 Stable tag: 3.1.0
 Requires PHP: 7.4
 WC requires at least: 9.6
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Sales booster for WooCommerce with BOGO, upsells, order bumps, direct checkout, quick view and side cart. Lift AOV without extra plugins.
+Boost sales for WooCommerce stores with BOGO deals, Upsell offers, Direct Checkout, Quick View and Advanced Coupons, plus side cart and order bumps.
 
-== Description == 
+== Description ==
 
-= Sell more with BOGO, upsells, order bumps, FOMO alerts and countdown timers for Woo. Built by weDevs, a trusted name in WordPress for over 13 years. =
+= Sell more with BOGO deals, Upsell offers, Advanced Coupons, Quick View and Direct Checkout for WooCommerce. Built by weDevs, a trusted name in WordPress for over 13 years. =
 
-Running a WooCommerce store is tough. You work hard to bring visitors in, but lose them to abandoned carts, slow product discovery, checkout friction, weak urgency, or single-item orders.
+Want more shoppers to buy, and to spend a little more every time they do? StoreGrowth gives your WooCommerce store five simple ways to get there: BOGO deals that move more stock, one-click Upsell offers that grow every order, Advanced Coupons that apply themselves, Quick View popups that help shoppers find the right product faster, and Direct Checkout, a Buy Now button that lets ready buyers skip the cart. It's all in one plugin, so you can grow your sales without juggling a stack of separate tools.
 
-[StoreGrowth](https://storepulse.co/storegrowth/) fixes this with one modular WooCommerce sales booster. It brings together **BOGO deals, upsells, cross sells, Direct Checkout, Buy Now buttons, Quick View, Fly Cart / Side Cart, Upsell Order Bump, Free Shipping Bar, Countdown Timer, Floating Announcement Bar, Live Sales Popups, Sales Notification and Stock Bar** so you can increase WooCommerce sales without juggling multiple separate plugins.
-
-StoreGrowth is built and maintained by weDevs - a WordPress-focused software company with 13 years in the ecosystem, trusted by over 1 million users across its product portfolio.
+StoreGrowth is a sales booster for WooCommerce with 11 modules you can switch on one at a time. Set each one up in minutes with a live preview.
 
 [youtube https://www.youtube.com/watch?v=MFcXkKzaGwM]
 
-= Who Is StoreGrowth For? =
+= Why store owners choose StoreGrowth =
 
-StoreGrowth is designed for anyone who wants to sell more with WooCommerce:
+* **Replace a stack of sales plugins.** BOGO, order bumps, coupons, a side cart, quick view, direct checkout, countdown timers and sales pop-ups live in one plugin, with one dashboard, one set of updates and one support team.
+* **Free to start.** The free version includes all 11 modules.
+* **Use only what you need.** Each module turns on with one switch, and modules you don't use don't load on your store.
+* **Ready for today's WooCommerce.** Works with the block cart and checkout, High-Performance Order Storage (HPOS) and Dokan marketplaces.
 
-* **E-commerce entrepreneurs:** Increase average order value, reduce cart abandonment and promote offers without hiring developers.
-* **Marketing teams:** Launch BOGO deals, flash sales, free shipping campaigns, sales countdown timers and checkout upsells from one toolkit.
-* **Store managers:** Improve the shopping journey with Quick View, WooCommerce Side Cart, Buy Now buttons and Direct Checkout.
-* **Agencies:** Deploy one reliable WooCommerce conversion plugin across client stores instead of managing a stack of separate add-ons.
-* **Marketplace owners:** Use selected StoreGrowth features with Dokan to help vendors create stronger promotional campaigns.
+= New in StoreGrowth 3.1 =
 
-If your default WooCommerce setup is not enough, StoreGrowth is built for you.
+* **Smart Coupons:** advanced coupons that apply themselves, plus coupon codes and shareable coupon links.
+* **Cart Rewards:** a cart progress bar toward free shipping, a coupon, a free gift or a discount. It replaces the Free Shipping Bar, and your free shipping rule carries over.
+* **Block cart and checkout support** for StoreGrowth messages, the rewards bar and automatic coupons.
 
-= The StoreGrowth Advantage =
+= 🧭 Find the right tool for your goal =
 
-[StoreGrowth](https://storepulse.co/storegrowth/) is more than a feature list. It is a practical WooCommerce conversion toolkit built around the moments where stores usually lose revenue.
+* **Orders are too small?** Use BOGO, Upsell Order Bump, Smart Coupons and Cart Rewards.
+* **Shoppers leave before checkout?** Use Quick View, Fly Cart and Direct Checkout.
+* **Visitors keep putting off the purchase?** Use the Countdown Timer and Stock Bar.
+* **Offers go unnoticed, or the store feels quiet?** Use the Floating Bar and Sales Notification.
 
-=== Replace multiple WooCommerce sales plugins ===
+= 💰 Increase your average order value =
 
-Many stores use one plugin for quick view, side cart, direct checkout, WooCommerce order bump offers, countdown timers, and sales notifications. StoreGrowth brings the core sales modules into one place so your team can launch campaigns faster and manage fewer moving parts.
+#### Smart Coupons: advanced coupons, automatic discounts and coupon links (new)
 
-=== Improve the full buying journey ===
+Standard coupons only work when shoppers remember to type them in. Smart Coupons gives you advanced coupons that can apply the discount for them, so nobody has to hunt for a code.
 
-StoreGrowth supports the full path from product browsing to checkout. Quick View helps shoppers inspect products faster. Fly Cart keeps the cart visible. Direct Checkout and Buy Now buttons reduce extra clicks. Upsell Order Bump, WooCommerce cart upsell offers and cross sell campaigns help increase AOV. BOGO deals, free shipping bars, stock bars and countdown timers add urgency, value and motivation.
+* Choose how each coupon reaches shoppers: **Automatic** (applies itself when the cart qualifies), **Discount code**, or **Link** (a coupon URL you can share in ads, emails and messages).
+* Give a percentage off, a fixed amount off, or a Buy X Get Y deal on the whole store, chosen products or chosen categories.
+* Protect your margin with a minimum purchase, usage limits, start and end dates and the option to skip products already on sale.
+* Tell shoppers about an automatic discount before it applies: a badge on the product page, and a note in the cart while a minimum isn't reached, such as "Add $20 more to unlock 10% off".
+* When a coupon and a BOGO deal both apply, the bigger saving wins, and the cart tells the shopper why.
+* Track each coupon's uses, discount given and revenue. Smart Coupons are regular WooCommerce coupons, so code and link coupons also appear under WooCommerce > Coupons.
+* Run one automatic coupon at a time, plus as many code and link coupons as you like.
 
-=== Activate only what you need ===
+#### Cart Rewards: free shipping bar and cart goals (new)
 
-StoreGrowth is modular. You can turn modules on or off from the StoreGrowth dashboard, so your store only uses the features needed for your current sales strategy.
+Give shoppers a reason to add one more item. Cart Rewards shows a progress bar in the cart, so they see how close they are to their reward.
 
-= The StoreGrowth Playbook: A Module-by-Module Guide =
+* Set a spending goal for free shipping, a coupon code, a free gift or a discount.
+* Show the progress bar on the cart page, in the side cart, or both. It also works on the block cart.
+* Rewards follow the cart: if the cart drops below the goal, the reward goes away, and it comes back when the cart grows again.
+* Your existing free shipping rule carries over automatically.
 
-You’ve seen the powerful results you can achieve. Now, let’s explore the tools.
+#### BOGO: buy one get one free and free gift deals
 
-= Use Case 1: Fix Cart Abandonment & Checkout Friction =
+A free gift with purchase is one of the clearest offers a shopper can see. Use [BOGO](https://storepulse.co/plugins/storegrowth/features/bogo/) deals to move stock, promote new products, run seasonal offers and lift order value.
 
-Before you increase AOV, you need to stop losing the orders customers already want to place. StoreGrowth helps shorten the path from browsing to buying with Fly Cart, Direct Checkout, Buy Now buttons and Quick View.
-
-=== Fly Cart / WooCommerce Side Cart ===
-
-The [Fly Cart](https://storepulse.co/storegrowth/features/fly-cart/) module, previously named Quick Cart, adds a modern WooCommerce side cart that opens instantly after a product is added. Shoppers can review items, update quantities, apply coupons, check subtotals and continue to checkout without leaving the current page.
-
-This module is ideal for stores that want a smoother AJAX cart, faster cart review, better coupon visibility and fewer interruptions between Add to Cart and checkout.
-
-Key side cart features:
-* AJAX cart updates without page reloads.
-* Side cart or centered popup layout.
-* Product image, price, quantity and remove controls.
-* Coupon field inside the cart drawer.
-* Auto-open behavior after Add to Cart.
-* Cart icon position, color and design controls. 
-
-[👉 Fly Cart Documentation](https://storepulse.co/storegrowth/docs/modules/fly-cart/)
-
-=== WooCommerce Direct Checkout / Buy Now Button ===
-
-The [Direct Checkout](https://storepulse.co/storegrowth/features/direct-checkout) module is built for high-intent shoppers who are ready to buy. Add a customizable **Buy Now** button, redirect customers straight to checkout, or reduce extra cart steps that can cause hesitation.
-
-[youtube https://www.youtube.com/watch?v=2SxjP61pbmc]
-
-Use WooCommerce Direct Checkout for single-product stores, flash sales, paid ad landing pages, digital products, campaign pages and products where speed matters.
-
-With StoreGrowth Direct Checkout, you can:
-* Add a Buy Now button beside or instead of the default Add to Cart button.
-* Send shoppers directly to the WooCommerce checkout page.
-* Display direct checkout buttons on product pages, shop pages or category pages.
-* Customize button text, style, typography, spacing and placement.
-* Combine Direct Checkout with Fly Cart for a faster cart-to-checkout flow.
-
-[👉 Direct Checkout Documentation](https://storepulse.co/storegrowth/docs/modules/direct-checkout/)
-
-=== Quick View for WooCommerce ===
-
-[Quick View](https://storepulse.co/storegrowth/features/quick-view) helps customers inspect products without opening a separate product page. Shoppers can preview images, price, short description, variations and Add to Cart options inside a popup from the shop or category page.
-
-[youtube https://www.youtube.com/watch?v=WzPZWGf26AM]
-
-A quick view plugin for WooCommerce is useful when shoppers compare many products, browse collections, or need a faster way to decide. It reduces unnecessary page loads and keeps visitors in the buying flow.
-
-StoreGrowth Quick View includes:
-* Quick View product popups from shop and archive pages.
-* AJAX Add to Cart support from the modal.
-* Image gallery, product details and variation support.
-* Button placement options, including icon, text button or image overlay.
-* Popup styling controls for a branded product preview experience.
-
-[👉 Direct Checkout Documentation](https://storepulse.co/storegrowth/docs/modules/quick-view/)
-
-
-= Use Case 2: Maximize Average Order Value =
-
-A store can get more revenue from the same traffic when customers add more relevant products to each order. StoreGrowth helps you increase average order value with WooCommerce upsells, cross sells, cart upsell offers, checkout upsells, order bumps, BOGO deals and free shipping goals.
-
-=== Upsell Order Bump, art upsell and WooCommerce cross sell offers ===
-
-The [Upsell Order Bump](https://storepulse.co/storegrowth/features/upsell-order-bump) module shows one-click offers during checkout. Because the offer appears at the moment of highest purchase intent, customers can add a related product, upgrade, accessory, warranty, sample pack, refill, bundle item or discounted add-on without leaving checkout.
-
-[youtube https://www.youtube.com/watch?v=6JSHwbF21UM]
-
-Use this module when you need a WooCommerce upsell plugin, WooCommerce order bump, checkout upsell, cart upsell workflow or cross sell offer in one place.
-
-With Upsell Order Bump, you can:
-* Create checkout order bump campaigns.
-* Target offers by selected products or categories.
-* Offer free, fixed-price or percentage discount add-ons.
-* Schedule order bump campaigns for seasonal promotions.
-* Customize the offer box copy, colors, spacing and design.
-* Let shoppers accept the offer without interrupting checkout.
-
-[👉Upsell Order Bump Documentation](https://storepulse.co/storegrowth/docs/modules/upsell-order-bump/)
-
-=== BOGO Deals / Buy One Get One for WooCommerce ===
-
-[BOGO](https://storepulse.co/storegrowth/features/bogo) is one of the clearest ways to encourage larger orders. StoreGrowth lets you create WooCommerce BOGO deals such as Buy X Get X, Buy X Get Y, buy one get one free, discounted second-item offers, free gift campaigns and product or category based promotions.
+* Create BOGO offers where a second product is free or discounted.
+* Let shoppers pick the gift option they want, such as a color or size.
+* Show the deal with a badge on shop and product pages and a clear offer box on the product page.
+* Match the BOGO offer box to your store with your own colors and sizes.
 
 [youtube https://www.youtube.com/watch?v=Q52ySsAcxzk]
 
-Use BOGO deals to move inventory, promote bundles, create seasonal offers, improve cart value and give shoppers a strong reason to buy now.
+[BOGO documentation](https://storepulse.co/plugins/storegrowth/docs/modules/bogo/)
 
-StoreGrowth BOGO supports:
-* Buy X Get X and Buy X Get Y deal types.
-* Product-based and category-based BOGO rules.
-* Minimum quantity requirements.
-* Free or discounted offer product settings.
-* BOGO offer boxes, badges and promotional messages.
-* Campaign scheduling for limited-time BOGO offers.
+#### Upsell Order Bump: one-click checkout upsells
 
-[👉BOGO Documentation](https://storepulse.co/storegrowth/docs/modules/bogo/)
+Checkout is when shoppers are most ready to buy. [Upsell Order Bump](https://storepulse.co/plugins/storegrowth/features/upsell-order-bump/) shows one relevant upsell offer right there, such as an accessory, a refill or an upgrade, and the shopper adds it with one click without leaving the page.
 
-=== Free Shipping Bar ===
+* Show the right upsell or cross-sell when chosen products or categories are in the cart.
+* Offer the add-on at a percentage off, a fixed price or for free, with the regular price crossed out.
+* Run an offer every day or only on chosen days of the week.
+* Write your own offer text and match the box to your store's design, with a live preview.
 
-Free shipping works better when customers can see how close they are to unlocking it. StoreGrowth includes [Free Shipping Bar](https://storepulse.co/storegrowth/features/free-shipping-bar/) so you can show dynamic cart progress messages based on order value.
+[youtube https://www.youtube.com/watch?v=6JSHwbF21UM]
 
-[youtube https://www.youtube.com/watch?v=1PNxBY_ECYQ]
+[Upsell Order Bump documentation](https://storepulse.co/plugins/storegrowth/docs/modules/upsell-order-bump/)
 
-Use the Free Shipping Bar to encourage larger carts, reduce shipping-related hesitation and turn a shipping threshold into an average order value strategy.
+= 🛒 Help more shoppers reach checkout =
 
-You can configure:
-* Free shipping goal amount.
-* Dynamic progress messages.
-* Sticky or static display positions.
-* CTA text, colors, icons and design settings.
-* Storewide or targeted promotional display.
+#### Quick View: product quick view popup
 
-[👉 Free Shipping Bar Documentation](https://storepulse.co/storegrowth/docs/modules/free-shipping-rules/)
+Opening product after product slows shoppers down. [Quick View](https://storepulse.co/plugins/storegrowth/features/quick-view/) shows product photos, price, details and Add to Cart in a popup right on the shop page, so shoppers can compare products without opening each product page.
 
-= Use Case 3: Create Urgency, Scarcity & FOMO =
+* Let shoppers move to the previous or next product inside the quick view popup.
+* Choose what the popup shows, such as the title, price, description, image and Add to Cart button.
+* Pick the button text, its position and colors, image zoom and an opening animation.
+* Decide where shoppers go after adding to cart: the cart, checkout or the same page.
 
-Customers often delay purchases when the offer feels open-ended and FOMO driven. StoreGrowth helps create urgency with Countdown Timer, Sales Countdown, Stock Bar, BOGO scheduling and time-sensitive promotional messages.
+[youtube https://www.youtube.com/watch?v=WzPZWGf26AM]
 
-=== Countdown Timer / Sales Countdown ===
+[Quick View documentation](https://storepulse.co/plugins/storegrowth/docs/modules/quick-view/)
 
-The [Sales Countdown Timer](https://storepulse.co/storegrowth/features/sales-countdown/) module helps you display campaign deadlines for WooCommerce promotions. Use it for flash sales, holiday offers, limited-time discounts, product launches, coupon deadlines and seasonal campaigns.
+#### Fly Cart: side cart for WooCommerce
 
-A sales countdown timer gives shoppers a clear reason to act now instead of postponing the purchase. You can use it on product pages, selected offers or store campaigns where timing matters.
+Sending shoppers to a separate cart page breaks their flow. [Fly Cart](https://storepulse.co/plugins/storegrowth/features/fly-cart/) opens a side cart drawer on the same page, so shoppers can review items, change quantities and head to checkout when they're ready. (Fly Cart was formerly called Quick Cart.)
 
-Countdown Timer helps you:
+* Show product images, prices, quantity controls and a remove button.
+* The cart updates without reloading the page.
+* Shows the same product details as your cart page, such as variation options and deal labels.
+* Place the floating cart icon in any of the four corners and match its colors to your store.
+* On Dokan marketplaces, show each item's vendor store name.
 
-* Add timers to WooCommerce promotions.
-* Show campaign deadlines clearly.
-* Support flash sales and limited-time discounts.
-* Customize the timer style to match your store.
-* Combine urgency with BOGO, free shipping or checkout upsells.
+[Fly Cart documentation](https://storepulse.co/plugins/storegrowth/docs/modules/fly-cart/)
 
-[👉 Countdown Timer Documentation](https://storepulse.co/storegrowth/docs/modules/countdown-timer/)
+#### Direct Checkout: Buy Now button
 
-=== Stock Bar / Stock Countdown Bar ===
+Some shoppers already know what they want. [Direct Checkout](https://storepulse.co/plugins/storegrowth/features/direct-checkout/) adds a **Buy Now** button next to Add to Cart on product pages. It skips the cart page and takes shoppers straight to checkout.
 
-The [Stock Bar](https://storepulse.co/storegrowth/features/stock-countdown-bar/) module helps show inventory urgency by displaying stock progress or low-stock messages on product pages. It is useful for bestsellers, limited inventory, seasonal products, exclusive drops and high-demand items.
+* Great for single-product stores, flash sales, ad landing pages and digital products.
+* Works with simple products.
+* Style the button with your own colors, text size and corner radius.
+
+[youtube https://www.youtube.com/watch?v=2SxjP61pbmc]
+
+[Direct Checkout documentation](https://storepulse.co/plugins/storegrowth/docs/modules/direct-checkout/)
+
+= ⏳ Add urgency and social proof =
+
+#### Countdown Timer: sales countdown for limited-time offers
+
+A deadline gives shoppers a reason to buy now instead of later. The [Countdown Timer](https://storepulse.co/plugins/storegrowth/features/sales-countdown/) adds a sale price with a live countdown to your product pages, which is ideal for flash sales, product launches and holiday deals.
+
+* Add timers to as many products as you like, each with its own discount and dates.
+* Show the discount in the heading, such as "Hurry, 20% off ends in".
+* Choose a color template and set the timer's background, border and heading colors.
+* Deals start and end at the exact time you set, in your site's timezone.
+
+[Countdown Timer documentation](https://storepulse.co/plugins/storegrowth/docs/modules/countdown-timer/)
+
+#### Stock Bar: low stock progress bar
+
+When shoppers see that only a few items are left, "maybe later" turns into "now". The [Stock Bar](https://storepulse.co/plugins/storegrowth/features/stock-countdown-bar/) shows how much is sold and how much is left on product pages, which works well for bestsellers, limited stock and seasonal products.
+
+* Show a stock progress bar with sold and available items.
+* Show or hide a low-stock message.
+* Match the bar to your store's colors and font.
 
 [youtube https://www.youtube.com/watch?v=2ib1uQXQ7zs]
 
-Use the WooCommerce stock bar or stock progress bar when customers need a visible signal that a product may run out. It can support faster purchase decisions without relying only on discounts.
+[Stock Bar documentation](https://storepulse.co/plugins/storegrowth/docs/modules/stock-bar/)
 
-[👉 Stock Count Bar Documentation](https://storepulse.co/storegrowth/docs/modules/stock-bar/)
+#### Floating Bar: announcement and notification bar
 
-= Use Case 4: Build Trust & Keep Offers Visible =
+A great offer won't help if nobody sees it. The [Floating Bar](https://storepulse.co/plugins/storegrowth/features/woocommerce-notification-floating-bar/) keeps one message at the top of the screen while visitors browse, such as a sale, a coupon, a free shipping offer or a store notice.
 
-Strong offers fail when shoppers do not notice them or do not trust the store enough to complete the order. StoreGrowth helps with social proof, floating announcements and visible promotional messaging.
+* Write your message and add a button that opens a link or closes the bar.
+* Keep the bar in place as visitors scroll, or let it scroll away.
+* Choose colors, a font and a ready-made template.
 
-=== Sales Notification / Live Sales Popups ===
+[Floating Bar documentation](https://storepulse.co/plugins/storegrowth/docs/modules/floating-bar/)
 
-The [Sales Notification](https://storepulse.co/storegrowth/features/sales-notification/) module, previously named Sales Pop, shows live sales popups or recent purchase notifications. These WooCommerce sales notification popups help visitors see that your store is active and that other customers are buying.
+#### Sales Notification: sales pop-ups for social proof
+
+New visitors trust a store that looks busy. [Sales Notification](https://storepulse.co/plugins/storegrowth/features/sales-notification/) shows small purchase pop-ups while people browse, which builds trust and a little FOMO. (This module was formerly called Sales Pop.)
+
+* Pick the products to show, or fill the list from your recent orders or best sellers.
+* Use your own list of names and locations for the pop-ups.
+* Choose a ready-made template and let shoppers close the pop-ups.
 
 [youtube https://www.youtube.com/watch?v=KGuWQe2O8xA]
 
-Use Live Sales Popups for new visitors, product launches, high-traffic campaigns, seasonal offers and stores that need stronger trust signals.
+[Sales Notification documentation](https://storepulse.co/plugins/storegrowth/docs/modules/sales-notification/)
 
-You can configure:
+= 🎯 Campaign ideas you can build with StoreGrowth =
 
-* Real or virtual sales notifications.
-* Product links inside notification popups.
-* Timing, delay, loop and display duration.
-* Page, device and product targeting.
-* Popup position, text, image and design settings.
+The modules work best together. Four simple recipes:
 
-[👉 Sales Notification Documentation](https://storepulse.co/storegrowth/docs/modules/sales-notification/)
+* **Flash sale:** a Countdown Timer on the sale products, a Floating Bar that announces the deal, and Direct Checkout so ready buyers go straight to checkout.
+* **Bigger orders:** BOGO deals while shoppers browse, an Upsell Order Bump at checkout, and a Cart Rewards bar that shows how close they are to free shipping.
+* **Fewer abandoned carts:** Quick View for faster browsing, Fly Cart to keep the cart in view, and an automatic coupon for carts that reach your minimum.
+* **Product launch:** Sales Notification pop-ups for social proof, a Stock Bar on limited items, and a Smart Coupons link in your launch email.
 
-=== Floating Announcement Bar / Floating Bar ===
+= 📊 See which offers make you money =
 
-The [Floating Announcement Bar](https://storepulse.co/storegrowth/features/woocommerce-notification-floating-bar/) keeps your most important sales message visible while visitors browse. Use it for coupons, flash sale announcements, free shipping campaigns, BOGO promotions, holiday offers, launch notices or storewide updates.
+StoreGrowth records which offer helped each order, so you keep the deals that work and drop the rest.
 
-A floating bar is useful when your offer is too important to hide inside a product description or banner. Place it at the top or bottom of the screen and keep the CTA visible without taking shoppers away from the product page.
+* The **Dashboard** shows offer revenue, discount given and revenue by offer for the last 30 days.
+* Inside **WooCommerce Analytics**, you get a StoreGrowth offer filter, an Offer column and an offer revenue tile.
 
-[👉 Floating Bar Documentation](https://storepulse.co/storegrowth/docs/modules/floating-bar/)
+= ✨ StoreGrowth Pro: run bigger sales with less work =
 
-= How StoreGrowth Supports WooCommerce Conversion Rate Optimization =
+[StoreGrowth Pro](https://storepulse.co/plugins/storegrowth/pricing/) helps you plan bigger sales, reach the right shoppers and see exactly what each offer earns. It works alongside the free plugin, and every Pro plan includes every Pro feature.
 
-StoreGrowth helps with WooCommerce conversion rate optimization by improving the areas that influence buying decisions: product discovery, cart experience, checkout speed, offer visibility, average order value, urgency and trust.
+**Campaigns (new in 3.1)**
+Plan a whole sale on one page, such as Black Friday, a flash sale, a clearance or a product launch. Start from a template, set the dates, attach your coupons, BOGO deals and order bumps, and choose how the sale shows up: countdown timers, the notification bar, sale badges, sales pop-ups, the rewards bar and more. Share one campaign link in ads, emails and texts. The sale starts and ends on time, your everyday offers come back on their own, and you see each campaign's revenue, orders and change in average order value.
 
-For ecommerce checkout optimization, combine Direct Checkout, Buy Now buttons and Upsell Order Bump. For average order value growth, combine BOGO deals, WooCommerce cross sell offers, cart upsells and Free Shipping Bar. For promotional urgency, use Countdown Timer, Stock Bar, Floating Announcement Bar and Sales Notification together during campaign periods.
+**Full Analytics**
+See which offers, campaigns and store displays bring in money. Compare any date range with the previous period, see take rates for order bumps and BOGO deals, filter by Dokan vendor and export your data to CSV.
 
-This gives store owners a practical way to test different sales boosters without custom development.
+**No limits**
+Run unlimited automatic coupons, Cart Rewards milestones, BOGO offers and order bumps.
 
-= Campaign Ideas You Can Build with StoreGrowth =
+**More ways to sell with every module**
 
-StoreGrowth is useful because the modules can work together as campaign building blocks, not just separate features.
+* **Smart Coupons:** even more advanced coupons, with "buy more, save more" tiered discounts, coupons for first-time, returning or specific customers, and more than one use per customer.
+* **Cart Rewards:** a chain of rewards (for example free shipping, then a free gift, then a discount), plus display rules for devices, pages and timing.
+* **BOGO:** Buy X Get X offers with the same product as the gift, a minimum purchase quantity and offers that run on chosen days of the week.
+* **Fly Cart:** a centered popup layout, a coupon field inside the cart, auto-open after Add to Cart and two more icon positions.
+* **Direct Checkout:** your own button text, Buy Now buttons on the shop page, Buy Now instead of Add to Cart, checkout from the Fly Cart and a choice of which products get the button.
+* **Quick View:** add to cart without leaving the page, a Quick View button on the product image and a View Product Details button.
+* **Countdown Timer:** timers on the shop page and full control over the timer's colors and font.
+* **Stock Bar:** the bar on the shop page and for product variations, your own text, a low-stock threshold and more styling.
+* **Floating Bar:** top or bottom placement, a live countdown or a coupon code in the bar, display after a delay or a scroll, device and page targeting and your own icon.
+* **Sales Notification:** pop-ups on phones, page targeting, your own message, clickable product images, more design options and timing control.
 
-=== Flash Sale Campaign ===
+= Running a Dokan marketplace? =
 
-Use Countdown Timer, Floating Announcement Bar, Direct Checkout and Buy Now buttons to create a faster path from offer awareness to purchase. This is useful for weekend sales, limited-time discounts, product launches and holiday promotions.
+StoreGrowth works with [Dokan](https://dokan.co/docs/wordpress/integrations/storegrowth/). Vendors can create their own BOGO offers and countdown timer discounts from the vendor dashboard, and the Fly Cart can show each item's vendor store name. You decide what vendors are allowed to do. [Dokan integration guide](https://storepulse.co/plugins/storegrowth/docs/integrations/dokan/)
 
-=== Increasing Average Order Value ===
+= Who is StoreGrowth for? =
 
-Use Upsell Order Bump, WooCommerce cart upsell offers, cross sells, BOGO deals and Free Shipping Bar together when your goal is to increase average order value. Customers see relevant add-ons at checkout, promotional BOGO offers while browsing, and a clear reason to add more items before payment.
-
-=== Reducing Cart Abandonment ===
-
-Use Fly Cart, Quick View and Direct Checkout when customers browse multiple products but leave before checkout. Quick View reduces product-page back-and-forth, Fly Cart keeps the cart visible, and WooCommerce quick checkout options help ready buyers complete orders faster.
-
-=== Social Proof and Urgency ===
-
-Use Sales Notification, Live Sales Popups, Stock Bar and Sales Countdown to make your store feel active and time-sensitive. This works well for new visitors, product drops, low-stock products and promotional landing pages.
-
-= StoreGrowth and Dokan Marketplaces =
-
-StoreGrowth also supports [Dokan integration](https://dokan.co/docs/wordpress/integrations/storegrowth/) for selected marketplace growth features. Admins can enable supported modules so vendors can create stronger promotions from their vendor workflow.
-
-Supported Dokan use cases include vendor BOGO offers, Fly Cart improvements and Countdown Timer campaigns, depending on your StoreGrowth and Dokan setup.
+* **Store owners** who want bigger orders and fewer lost sales, without hiring a developer.
+* **Marketing teams** who run BOGO deals, upsell offers, flash sales, advanced coupons and free shipping offers.
+* **Store managers** who want a smoother shopping journey with Quick View, a side cart and Direct Checkout.
+* **Agencies** who want one reliable sales plugin for client stores instead of a stack of separate plugins.
+* **Marketplace owners** who use Dokan and want vendors to run their own offers.
 
 = Built by weDevs =
 
-StoreGrowth is developed by [weDevs](https://wedevs.com/), the team behind trusted WordPress and WooCommerce products. It is built for store owners who want practical conversion tools, clear module controls, tutorials, documentation and ongoing product improvements.
+StoreGrowth is built and maintained by [weDevs](https://wedevs.com/), the team behind Dokan and other WordPress and WooCommerce products.
 
-= Helpful StoreGrowth Links =
+= Helpful links =
 
-* [Visit Our Website](https://storepulse.co/storegrowth/)
-* [View All Features](https://storepulse.co/storegrowth/features/)
-* [Go Pro](https://storepulse.co/storegrowth/pricing/)
-* [Documentation](https://storepulse.co/storegrowth/docs/)
-* [Read Our Blog](https://storepulse.co/storegrowth/blog/)
+* [Visit Our Website](https://storepulse.co/plugins/storegrowth/)
+* [View All features](https://storepulse.co/plugins/storegrowth/features/)
+* [Documentation](https://storepulse.co/plugins/storegrowth/docs/)
+* [Go Pro](https://storepulse.co/plugins/storegrowth/pricing/)
+* [Read Our Blog](https://storepulse.co/plugins/storegrowth/blog/)
 * [Get Support](https://wordpress.org/support/plugin/storegrowth-sales-booster/)
-* [Video Tutorials](https://www.youtube.com/@wedevs/search?query=storegrowth)
-
-== Frequently Asked Questions ==
-
-= Does StoreGrowth slow down my site??
-
-No. StoreGrowth is lightweight and optimized for performance. It actually reduces “plugin bloat” by replacing 10+ separate plugins with one efficient toolkit.
-
-= Can I enable only the features I need?
-
-Yes. Every module (Fly Cart, Direct Checkout, BOGO, Upsells, etc.) can be toggled on or off individually, so you only load what you use.
-
-= Will it work with my theme and other plugins?
-
-StoreGrowth is built for maximum WooCommerce compatibility and works with most modern WordPress themes and plugins. If you ever face a conflict, our support team will help.
-
-= How can I get support?
-
-Storegrowth has a 24/7 dedicated developer team to provide support for any inconvenience.
-
-
-= Do you have a documentation guide?
-
-StoreGrowth has a detailed [document guide](https://storegrowth.io/docs/) to learn how you can use the plugin and customize the design according to your website. [Learn More](https://storegrowth.io/docs/)
-
-= Can I run multiple promotions at once?
-
-Yes. You can combine BOGO deals, Upsell Order Bumps, Free Shipping Bars, and Countdown Timers — they all work together to maximize conversions.
-
-= Will the Sales Notifications show fake orders?
-
-You can decide this. You can display real customer purchases for social proof, or use virtual/demo notifications for new stores.
-
-= Can I show different upsell products bump for specific products?
-
-It is easy to set different upsell order bumps. Go to StoreGrowth Dashboard > Modules > Upsell Order Bump  to create your own Upsells. [Learn More](https://storegrowth.io/docs/upsell-order-bump/)
-
-=  How does the stock progress bar help to increase sales?
-
-Real-time stock progress creates a FOMO scarcity. When users visit your store, they see the scarcity and are encouraged to take action.
-
-= Will side cart show real-time updates and subtotals of products?
-
-Yes, After adding a product the AJAX cart updates automatically, showing the subtotal and the products can be added or removed from the side cart.
-
-= How does the floating notification bar work?
-
-StoreGrowth floating notification bar displays ongoing offers and discounts while visitors are browsing the website. It creates great attention and helps to convert visitors into sales.
-
+* [Video tutorials](https://www.youtube.com/@wedevs/search?query=storegrowth)
 
 == Installation ==
 
-1. Upload the StoreGrowth - Sales Booster for WooCommerce plugin files to the `/wp-content/plugins/` directory, or install the plugin through the WordPress plugins screen directly. Just search with this plugin name StoreGrowth - Sales Booster.
-2. Activate the plugin through the 'Plugins' screen in WordPress
-3. Use the Sales Booster admin menu to configure the plugin
+1. Make sure WooCommerce 9.6 or newer is installed and active.
+2. In your WordPress admin, go to **Plugins > Add New**, search for "StoreGrowth", then click **Install Now** and **Activate**. You can also upload the plugin files to the `/wp-content/plugins/` folder.
+3. Go to **StoreGrowth > Modules** and switch on the modules you want.
+4. Open a module's settings, check the live preview and save.
+
+To use StoreGrowth Pro, keep the free plugin active, install StoreGrowth Pro and activate your license under **StoreGrowth > License**.
+
+== Frequently Asked Questions ==
+
+= What's new in StoreGrowth 3.1? =
+
+StoreGrowth 3.1 adds Smart Coupons, a new module for advanced coupons: automatic, code and link coupons. Cart Rewards replaces the Free Shipping Bar with milestones that can earn shoppers free shipping, a coupon, a free gift or a discount. StoreGrowth Pro adds Campaigns, so you can plan a whole sale on one page and see what it earned. StoreGrowth messages, the rewards bar and automatic coupons also show on WooCommerce's block cart and checkout.
+
+= I used the Free Shipping Bar. What changes when I update to 3.1? =
+
+Cart Rewards replaces the Free Shipping Bar (Free Shipping Rules). Your free shipping rule carries over as the first milestone, so you don't need to set it up again. A few things now work differently:
+
+* The milestone counts the cart subtotal after discounts, with or without tax the same way your store shows prices. Before 3.1 it counted the subtotal before tax and discounts, so a cart with a coupon may now need a little more to reach free shipping.
+* Rewards follow the cart. If a shopper drops below a milestone, the reward is removed, and it comes back when the cart goes above the milestone again.
+* While the cart is below your free shipping milestone, WooCommerce's own "Free shipping" option is hidden at checkout. Once the cart reaches the milestone, Free shipping is selected for the shopper.
+* If you offered free shipping to everyone in WooCommerce, shoppers below the milestone will no longer see it. Please check **WooCommerce > Settings > Shipping** after updating.
+
+The free plugin includes one milestone. StoreGrowth Pro lets you add more.
+
+= Is StoreGrowth free? What does StoreGrowth Pro add? =
+
+Yes. The free plugin on WordPress.org includes all 11 modules, including BOGO, Upsell Order Bump, Direct Checkout, Quick View and Smart Coupons. Some modules have usage limits, such as one automatic Smart Coupon at a time and one Cart Rewards milestone. StoreGrowth Pro removes the limits, adds advanced options to every module, and adds Campaigns and full Analytics. StoreGrowth Pro works alongside the free plugin.
+
+= Does StoreGrowth slow down my site? =
+
+StoreGrowth is modular. Only the modules you switch on load on your store, so your site doesn't carry code for tools you don't use.
+
+= Can I enable only the features I need? =
+
+Yes. Every module (BOGO, Upsell Order Bump, Direct Checkout, Quick View, Smart Coupons, Fly Cart and the rest) can be switched on or off from **StoreGrowth > Modules**.
+
+= Will it work with my theme and other plugins? =
+
+StoreGrowth works with most WooCommerce themes. If something doesn't look right, ask in the support forum or contact us, and we'll help.
+
+= Does StoreGrowth work with WooCommerce's block cart and checkout? =
+
+Yes. Since 3.1, StoreGrowth messages, the Cart Rewards bar and automatic coupon names show on the block cart, the block mini-cart (WooCommerce 11.1 or newer) and the block checkout. StoreGrowth also supports WooCommerce High-Performance Order Storage (HPOS).
+
+= What do I need to run StoreGrowth? =
+
+WordPress 6.2 or newer, PHP 7.4 or newer and WooCommerce 9.6 or newer. StoreGrowth Pro needs WordPress 6.8 or newer.
+
+= What makes Smart Coupons more advanced than standard coupons? =
+
+A standard coupon waits for the shopper to type a code. Smart Coupons can also apply a discount on its own when the cart qualifies, or from a coupon link you share. You can give a percentage off, a fixed amount off or a Buy X Get Y deal, and set a minimum purchase, usage limits, start and end dates and whether sale items are left out. Shoppers see a badge on the product page and a note in the cart before an automatic coupon applies, and you can see each coupon's uses, discount given and revenue.
+
+= Are Smart Coupons regular WooCommerce coupons? =
+
+Yes. Code and link coupons also appear under **WooCommerce > Coupons**. Fixed amounts and milestones use your store's base currency. Multi-currency is not supported.
+
+= Can I offer a free gift with a BOGO deal? =
+
+Yes. A BOGO offer can make the second product free or discounted, so it works for "buy one, get one free" deals and free gifts with purchase. If the gift is a variable product, shoppers pick the option they want, such as a color or size.
+
+= Can I run several promotions at the same time? =
+
+Yes. You can use BOGO deals, Upsell Order Bumps, Smart Coupons, Cart Rewards and Countdown Timers together. When a Smart Coupon and a BOGO deal both apply to a cart, the shopper gets the bigger saving, and the cart explains why.
+
+= Does the Direct Checkout Buy Now button work with all products? =
+
+The Buy Now button works with simple products. It takes shoppers straight to checkout and skips the cart page.
+
+= Can shoppers add to cart from the Quick View popup? =
+
+Yes. The quick view popup can show the Add to Cart button, and you choose where shoppers go next: the cart, checkout or the same page.
+
+= What do the Sales Notification pop-ups show? =
+
+They show a product with a name, a location and a time. You choose the products, or fill the list from your recent orders or best sellers. The names and locations come from lists you enter in the settings, so the pop-ups never show your customers' real details.
+
+= Can I show different upsell offers for different products? =
+
+Yes. Go to **StoreGrowth > Modules > Upsell Order Bump** and create an order bump for the products or categories you choose. [Learn more](https://storepulse.co/plugins/storegrowth/docs/modules/upsell-order-bump/)
+
+= How does the Stock Bar help sales? =
+
+It shows how many items are sold and how many are left. When shoppers see that stock is running low, they're more likely to buy now instead of waiting.
+
+= Does the side cart update the subtotal right away? =
+
+Yes. When a shopper adds, removes or changes a product, the Fly Cart updates the items and the subtotal without reloading the page.
+
+= How does the Floating Bar work? =
+
+It keeps one message at the top of the screen while visitors browse, such as a sale or a free shipping offer, with an optional button that opens a link.
+
+= Does StoreGrowth work with Dokan? =
+
+Yes. On a Dokan marketplace, vendors can create their own BOGO offers and countdown timer discounts from the vendor dashboard, and the Fly Cart can show each item's vendor store name. You control what vendors can do from the StoreGrowth settings.
+
+= Do you have documentation? =
+
+Yes. The [StoreGrowth documentation](https://storepulse.co/plugins/storegrowth/docs/) explains how to set up and customize every module.
+
+= How can I get support? =
+
+Ask in the [WordPress.org support forum](https://wordpress.org/support/plugin/storegrowth-sales-booster/), or reach our team through the [StorePulse contact page](https://storepulse.co/contact/). Both are open to free and Pro users.
+
+== Screenshots ==
+
+1. StoreGrowth on a WooCommerce store: a countdown timer and stock bar on product pages, and a side cart.
+2. Smart Coupons: an automatic coupon applied in the cart, and the three ways shoppers can get a coupon.
+3. Cart Rewards: a progress bar shows shoppers how close they are to free shipping, a free gift or a discount.
+4. Campaigns (StoreGrowth Pro): plan a sale's dates, offers and store displays on one page, and see what it earned (sample data).
+5. BOGO and Upsell Order Bump: a free gift offer on the product page and a one-click offer at checkout.
+6. Fly Cart: shoppers change quantities or remove items without leaving the page.
+7. Direct Checkout: the Buy Now button takes shoppers straight to checkout.
+8. Quick View: product photos and Add to Cart in a popup on the shop page.
+9. Cart Rewards: a free shipping progress message that encourages bigger orders.
+10. Sales Notification: a purchase pop-up while visitors browse the shop.
+11. Stock Bar: sold and remaining stock on a product page.
+12. Countdown Timer: a sale deadline on a product page.
+13. Fly Cart and Quick View working together on the shop page.
 
 == Changelog ==
 
@@ -489,6 +525,9 @@ StoreGrowth floating notification bar displays ongoing offers and discounts whil
 👉 [Check the Full Changelog](https://github.com/getdokan/storegrowth-sales-booster/blob/develop/CHANGELOG.md)
 
 == Upgrade Notice ==
+
+= 3.1.0 =
+Adds Smart Coupons and Cart Rewards. Cart Rewards replaces Free Shipping Rules: your rule carries over, but it now counts the subtotal after discounts and hides WooCommerce Free shipping below the milestone. Please check your shipping settings after updating.
 
 = 2.0.6 =
 Recommended update. This release improves WooCommerce compatibility, fixes translation text domains, improves BOGO duplicate offer handling, and updates AJAX URL handling for better site compatibility.
